@@ -27,7 +27,7 @@ with the other GAP packages, is in `compute/VERSIONS.md`. The GAP jobs ran on a 
 | statement in the paper | first program | result file | second program and its result |
 |---|---|---|---|
 | **Computation 1**: Ind(S) for the 97 simple groups of order ≤ 10⁷ and M₂₃, M₂₄, J₃, HS, McL | `compute/simple/main.g`, `main2.g`, `ind.g`, `patch.g` (recursion over GAP's maximal subgroups); `spor.g` (tables of marks for ten sporadic groups); driver `run.jl`, jobs `all.sbatch`, `rest.sbatch`, `spor.sbatch`; merged by `merge.py` | `compute/simple/table.csv`, `table_sporadic.csv`, `table.md` | `compute/check2/simple/task1.g`, `lib.g` (recursion from GAP's routines for alternating groups, ClassicalMaximals, AtlasRep; no tables of marks); `check2_task1.csv`. `compare.py`: 127 values, all agree. |
-| **Computation 2**: the test value κ(G/S)·(𝒥(S) − 1) of the 251 almost simple groups with socle of order ≤ 10⁷ | same programs as Computation 1 (column `crude` of `table.csv`) | `compute/simple/table.csv`, `table.md` | `compute/check2/simple/task2.g`; `check2_task2.csv`. `compare.py` compares, socle by socle, the number of groups, the numbers κ(G/S) and the test values: 1015 comparisons, all agree. |
+| **Computation 2**: the test value κ(G/S)·(𝒥(S) − 1) of the 251 almost simple groups with socle of order ≤ 10⁷ | same programs as Computation 1 (column `crude` of `table.csv`) | `compute/simple/table.csv`, `table.md` | `compute/check2/simple/task2.g`; `check2_task2.csv`. `compare.py` compares, socle by socle, the number of groups, the numbers κ(G/S) and the test values: 1015 comparisons, all agree. The formula itself, read against Theorem 3.1, and the six values at least 1: `compute/formula_check/` (`check_test_values.py`). |
 | **Computation 3**: the scan of all groups of Lie type with \|S\| > 10⁷, n ≤ 12 or exceptional, q ≤ 4096 (q ≤ 2²⁰ for L₂); the 18 exceptions of Table 2 | `ideas/as_bounds/pass1_b1.py` with `families.py`, `common.py` | printed by the script | `compute/check2/families/scan.py` (written from the paper of Garonzi and Margolis); `results/summary.txt`, `groups.csv`: the same 18 exceptions and no others. |
 | **Computation 4**: the bounds of Table 2 for the 18 exceptions | `compute/simple/exc.g`, `exc2.g` (output `exc.tsv`, `exc2.tsv`); sharper bounds `compute/tight/tight.g`, `tight_cm.g`, `ct.g`, driver `run.jl` | `compute/tight/results.md` (exact fractions), raw output in `compute/tight/raw/` | `compute/check2/table3/` (`bound.g`, `run_exact.g`, `run_bound.g`); `table3_check.csv`: every bound at or below the paper's. |
 | Computation 4: ClassicalMaximals lists of the nine groups that use it | (as above) | | `compute/check2/magma/README.md`: Magma gives the same classes and orders for all nine. |
@@ -48,7 +48,7 @@ the numbering of the paper.
 ## Rerunning
 
 - **Python scripts** run on any machine: `python3 ideas/as_bounds/pass1_b1.py`,
-  `python3 compute/theorem41/values.py`, and, from inside `ideas/14_checks`, `python3 run_maxsub.py`
+  `python3 compute/theorem41/values.py`, `python3 compute/formula_check/check_test_values.py`, and, from inside `ideas/14_checks`, `python3 run_maxsub.py`
   and `python3 independent_check.py`. `python3 compute/check2/families/scan.py` takes about 3.5 CPU
   minutes and needs sympy and mpmath.
 - **GAP programs** need the environment in `compute/env` (`julia --project=compute/env -e 'using Pkg;
@@ -62,6 +62,8 @@ the numbering of the paper.
 - The second programs take their subgroup data from GAP, as the first ones do, so a bug in GAP itself
   would not be caught. Section 7.7 and the comparison with CTblLib's orders of maximal subgroups are the
   checks that do not go through the same GAP routines.
+- Both programs compute the test value κ(G/S) · (𝒥(S) − 1) by the same formula. `compute/formula_check/`
+  reads that formula in each program against Theorem 3.1.
 - Seven rows of Table 2 rest on ClassicalMaximals and its Magma original, which could share an error.
   The margins in those rows are large (the largest μ(S) times the bound is 0.29).
 - The values of |Out(S)| were checked against Steinberg (1960), 3.4–3.6, and Kleidman–Liebeck Table
