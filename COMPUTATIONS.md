@@ -1,6 +1,6 @@
 # Computations behind "The Herzog–Schönheim conjecture for almost simple groups"
 
-G. L. W. Hart and C. B. Owens. This file maps every computer-assisted statement in the paper to the program
+C. B. Owens and G. L. W. Hart. This file maps every computer-assisted statement in the paper to the program
 that produced it, the file that holds the result, and the second program that confirms it. Paths are
 relative to the top of this repository. Each second program was written without opening the first one,
 and its results were compared with the first only after they were final.
