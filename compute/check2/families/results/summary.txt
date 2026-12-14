@@ -1,0 +1,145 @@
+order and data sanity checks passed
+nonabelian simple groups of order <= 10^7 in this enumeration: 97
+alternating: A_n for n >= 11 have order > 10^7; GM Prop 3.2 gives J - 1 < 1/3, product < 2/3
+L2(q): 82194 groups with q <= 2^20 and order > 10^7 checked (6.7 s)
+classical dim 3..12: 20479 groups with q <= 4096 checked (1.2 s)
+exceptional: 4238 groups with q <= 4096 checked (0.4 s)
+classical dim 13..60: 115680 groups with q <= 4096 checked; tau(|G|) computed for 15 (50.4 s)
+
+groups failing (bound * tau(|Out|)) < 1, excluding sporadics with a table of marks: 18
+   L6(2)        |Out|=  2 tau=2  ell=23  m1=63  J-1<=3.02025  product=6.0405
+   O8+(2)       |Out|=  6 tau=4  ell=22  m1=120  J-1<=1.35236  product=5.40946
+   L4(4)        |Out|=  4 tau=3  ell=15  m1=85  J-1<=1.36886  product=4.10659
+   L3(8)        |Out|=  6 tau=4  ell=10  m1=73  J-1<=0.956926  product=3.8277
+   L4(5)        |Out|=  8 tau=4  ell=14  m1=156  J-1<=0.716558  product=2.86623
+   L3(9)        |Out|=  4 tau=3  ell=10  m1=91  J-1<=0.785127  product=2.35538
+   L3(16)       |Out|= 24 tau=8  ell=10  m1=273  J-1<=0.279004  product=2.23203
+   L7(2)        |Out|=  2 tau=2  ell=14  m1=127  J-1<=1.02032  product=2.04063
+   L6(3)        |Out|=  4 tau=3  ell=23  m1=364  J-1<=0.6073  product=1.8219
+   L5(3)        |Out|=  2 tau=2  ell=12  m1=121  J-1<=0.844895  product=1.68979
+   L8(2)        |Out|=  2 tau=2  ell=20  m1=255  J-1<=0.79103  product=1.58206
+   L3(13)       |Out|=  6 tau=4  ell=9  m1=183  J-1<=0.362944  product=1.45178
+   O8+(3)       |Out|= 24 tau=8  ell=22  m1=1080  J-1<=0.175742  product=1.40594
+   S8(2)        |Out|=  1 tau=1  ell=18  m1=120  J-1<=1.24538  product=1.24538
+   O8-(2)       |Out|=  2 tau=2  ell=10  m1=119  J-1<=0.622066  product=1.24413
+   L6(4)        |Out|= 12 tau=6  ell=24  m1=1365  J-1<=0.180522  product=1.08313
+   L5(4)        |Out|=  4 tau=3  ell=13  m1=341  J-1<=0.350817  product=1.05245
+   L3(11)       |Out|=  2 tau=2  ell=9  m1=133  J-1<=0.500428  product=1.00086
+sporadics with a table of marks that fail the bound with tau: ['HS']
+groups failing with max(2, tau) (excluding TOM sporadics): 18
+sporadics with a table of marks that fail with max(2,tau): ['M24', 'HS']
+
+closest non-exceptions (product with tau):
+   U4(4)        classical n<=12  |Out|=  4 tau=3 ell=14 m1=325  J-1<=0.32408575  product=0.97225725
+   U6(2)        classical n<=12  |Out|=  6 tau=4 ell=20 m1=672  J-1<=0.23169168  product=0.92676673
+   L4(8)        classical n<=12  |Out|=  6 tau=4 ell=15 m1=585  J-1<=0.22896975  product=0.91587899
+   L4(7)        classical n<=12  |Out|=  4 tau=3 ell=14 m1=400  J-1<=0.30297571  product=0.90892713
+   L9(2)        classical n<=12  |Out|=  2 tau=2 ell=21 m1=511  J-1<=0.44402269  product=0.88804538
+   U5(2)        classical n<=12  |Out|=  2 tau=2 ell=10 m1=165  J-1<=0.40908631  product=0.81817262
+   L4(9)        classical n<=12  |Out|= 16 tau=5 ell=15 m1=820  J-1<=0.16344619  product=0.81723094
+   L3(25)       classical n<=12  |Out|= 12 tau=6 ell=10 m1=651  J-1<=0.12388349  product=0.74330095
+   L3(19)       classical n<=12  |Out|=  6 tau=4 ell=9 m1=381  J-1<=0.18421021  product=0.73684082
+   S6(3)        classical n<=12  |Out|=  2 tau=2 ell=17 m1=364  J-1<=0.36292088  product=0.72584175
+   O10+(2)      classical n<=12  |Out|=  2 tau=2 ell=20 m1=496  J-1<=0.35907129  product=0.71814258
+   O10-(2)      classical n<=12  |Out|=  2 tau=2 ell=19 m1=495  J-1<=0.34208675  product=0.68417351
+
+largest product (with tau) among groups that pass, per family:
+   alternating      A_n, n>=11   0.666667   (1 groups)
+   sporadic         Co3          0.431548   (17 groups)
+   L2               L2(256)      0.13278   (82194 groups)
+   classical n<=12  U4(4)        0.972257   (20479 groups)
+   exceptional      G2(4)        0.41535   (4238 groups)
+   classical n>=13  L13(2)       0.256965   (115680 groups)
+sporadic groups (GM Table 1 data, B_1 or B_2 as GM):
+   M23    |Out|=1 TOM=True  J-1<=0.4659  product(tau)=0.4659  product(max2)=0.93181
+   M24    |Out|=1 TOM=True  J-1<=0.53324  product(tau)=0.53324  product(max2)=1.0665
+   HS     |Out|=2 TOM=True  J-1<=0.71338  product(tau)=1.4268  product(max2)=1.4268
+   J3     |Out|=2 TOM=True  J-1<=0.0079439  product(tau)=0.015888  product(max2)=0.015888
+   McL    |Out|=2 TOM=True  J-1<=0.27386  product(tau)=0.54772  product(max2)=0.54772
+   He     |Out|=2 TOM=False J-1<=0.036126  product(tau)=0.072251  product(max2)=0.072251
+   Ru     |Out|=1 TOM=False J-1<=0.029348  product(tau)=0.029348  product(max2)=0.058697
+   Suz    |Out|=2 TOM=False J-1<=0.073971  product(tau)=0.14794  product(max2)=0.14794
+   ON     |Out|=2 TOM=False J-1<=0.00055402  product(tau)=0.001108  product(max2)=0.001108
+   Co3    |Out|=1 TOM=False J-1<=0.43155  product(tau)=0.43155  product(max2)=0.8631
+   Co2    |Out|=1 TOM=False J-1<=0.042067  product(tau)=0.042067  product(max2)=0.084134
+   Fi22   |Out|=2 TOM=False J-1<=0.032577  product(tau)=0.065154  product(max2)=0.065154
+   HN     |Out|=2 TOM=False J-1<=0.0010494  product(tau)=0.0020988  product(max2)=0.0020988
+   Ly     |Out|=1 TOM=False J-1<=8.8194e-6  product(tau)=8.8194e-6  product(max2)=1.7639e-5
+   Th     |Out|=1 TOM=False J-1<=9.3548e-7  product(tau)=9.3548e-7  product(max2)=1.871e-6
+   Fi23   |Out|=1 TOM=False J-1<=0.0042794  product(tau)=0.0042794  product(max2)=0.0085588
+   Co1    |Out|=1 TOM=False J-1<=0.0021453  product(tau)=0.0021453  product(max2)=0.0042906
+   J4     |Out|=1 TOM=False J-1<=6.8804e-7  product(tau)=6.8804e-7  product(max2)=1.3761e-6
+   Fi24'  |Out|=2 TOM=False J-1<=0.00074907  product(tau)=0.0014981  product(max2)=0.0014981
+   B      |Out|=1 TOM=False J-1<=2.4531e-8  product(tau)=2.4531e-8  product(max2)=4.9062e-8
+   M      |Out|=1 TOM=False J-1<=5.3595e-18  product(tau)=5.3595e-18  product(max2)=1.0719e-17
+   Tits   |Out|=2 TOM=False J-1<=0.023287  product(tau)=0.046573  product(max2)=0.046573
+
+tails: decreasing upper bounds on the product, evaluated at q = 4096 (classical dim 3..12, exceptional)
+   L3     h(4096) = 0.000249499   (m1 >= c q^2, C = 9)
+   Sz     h(4096) = 3.40612e-5   (m1 >= c q^2, C = 4)
+   L4     h(4096) = 9.64607e-8   (m1 >= c q^3, C = 14)
+   U3     h(4096) = 5.60726e-8   (m1 >= c q^3, C = 8)
+   S4     h(4096) = 3.45168e-8   (m1 >= c q^3, C = 9)
+   2G2    h(4096) = 1.01045e-8   (m1 >= c q^3, C = 5)
+   max over these families: 0.000249499 (L3);  min exponent e = 2, min C = 4
+   monotonicity: d ln h / d ln q <= -1.776 < 0 for q >= 4096
+   L2(q), q > 2^20: h2(2^20) = 0.00017974
+   (L2 tail bound at q = 4096 would be 0.0374399)
+   classical dim 13..60, q > 4096 (Lemma 4.4): max T_n(4096) = 1.27269e-31
+   classical dim > 60, all q (Lemma 4.4): U(61) = 9.10127e-6
+   (U(n) < 1 from n = 41 on)
+
+variants (product with tau) for groups of dimension <= 12 and exceptional groups with product >= 0.3:
+   name         GM (e^g+1)lnln | Robin B(x) | GM special ell | sigma(|S|)/|S| exact
+   L6(2)            6.0405 |    4.02763 |    1.83841 | 3.143325
+   O8+(2)          5.40946 |     3.6436 |    5.40946 | 3.113058
+   L4(4)           4.10659 |    2.75302 |    2.46395 | 2.373057
+   L3(8)            3.8277 |    2.59279 |     3.8277 | 1.864796
+   L4(5)           2.86623 |    1.91667 |    2.25204 | 1.435397
+   L3(9)           2.35538 |    1.59164 |    2.35538 | 1.454322
+   L3(16)          2.23203 |    1.49882 |    2.23203 | 1.367814
+   L7(2)           2.04063 |    1.34982 |     1.4576 | 0.956619
+   L6(3)            1.8219 |    1.20235 |     1.8219 | 0.928040
+   L5(3)           1.68979 |    1.12416 |    1.40816 | 0.844408
+   L8(2)           1.58206 |    1.04123 |    1.02834 | 0.746730
+   L3(13)          1.45178 |   0.977816 |    1.45178 | 0.703953
+   O8+(3)          1.40594 |   0.934457 |    1.40594 | 0.746028
+   S8(2)           1.24538 |   0.830149 |   0.761067 | 0.674296
+   O8-(2)          1.24413 |   0.837709 |    1.24413 | 0.729050
+   L6(4)           1.08313 |   0.712192 |    1.08313 | 0.589700
+   L5(4)           1.05245 |   0.696425 |    1.05245 | 0.578961
+   L3(11)          1.00086 |   0.673971 |    1.00086 | 0.573660
+   U4(4)          0.972257 |   0.653629 |   0.972257 | 0.531210
+   U6(2)          0.926767 |   0.621097 |   0.926767 | 0.534070
+   L4(8)          0.915879 |   0.607261 |   0.915879 | 0.468129
+   L4(7)          0.908927 |    0.60397 |   0.908927 | 0.477243
+   L9(2)          0.888045 |   0.582443 |   0.888045 | 0.397620
+   U5(2)          0.818173 |   0.556356 |   0.818173 | 0.475148
+   L4(9)          0.817231 |   0.541832 |   0.817231 | 0.428766
+   L3(25)         0.743301 |   0.496634 |   0.743301 | 0.421183
+   L3(19)         0.736841 |   0.493738 |   0.736841 | 0.349128
+   S6(3)          0.725842 |    0.48652 |   0.725842 | 0.413452
+   O10+(2)        0.718143 |   0.476246 |   0.718143 | 0.374221
+   O10-(2)        0.684174 |   0.453693 |   0.684174 | 0.376814
+   L10(2)         0.648554 |   0.424287 |   0.648554 | 0.299789
+   O7(3)          0.531758 |   0.356404 |   0.531758 | 0.302658
+   S4(8)          0.507287 |   0.341497 |   0.507287 | 0.307062
+   L3(17)          0.46136 |   0.308901 |    0.46136 | 0.180375
+   L3(27)         0.438276 |    0.29217 |   0.438276 | 0.190291
+   G2(4)           0.41535 |   0.280449 |          - | 0.260849
+   U4(5)          0.404657 |   0.271011 |   0.404657 | 0.236186
+   L3(32)         0.319217 |   0.212523 |   0.319217 | 0.130864
+   S4(7)          0.318603 |   0.215501 |   0.318603 | 0.187688
+   O12+(2)        0.310555 |   0.204379 |   0.310555 | 0.158672
+   S10(2)          0.30963 |   0.204354 |    0.30963 | 0.163446
+
+dimension >= 13, variants (k for Lemma 4.3: 'GM4.3' = 3n/2 + 14 sqrt n + 12 + log2log2 q as GM state it;
+   'L4.2' = 3n/2 + 4d(n) + pi(n) + log2log2 q + 3 log2 n + 8 from Lemma 4.2, plus 4 from Lemma 4.1(2)):
+   per-subgroup factor (e^g+1)lnln, k rule L4.2:  O14-(2) (k=62) 0.169035;  O14+(2) (k=62) 0.169001;  L13(2) (k=51) 0.161793
+   per-subgroup factor Robin B, k rule GM4.3:  L13(2) (k=81) 0.167312;  O14-(2) (k=85) 0.151817;  O14+(2) (k=85) 0.151788
+   per-subgroup factor Robin B, k rule L4.2:  O14-(2) (k=62) 0.110737;  O14+(2) (k=62) 0.110716;  L13(2) (k=51) 0.105344
+
+Robin variant (B(x) in place of (e^g+1) ln ln x), dimension <= 12 and exceptional, q <= 4096:
+   11 fail: L3(8), L3(9), L3(16), L4(4), L4(5), L5(3), L6(2), L6(3), L7(2), L8(2), O8+(2)
+
+CPU time: 214.8 s

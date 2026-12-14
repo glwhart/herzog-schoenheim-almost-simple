@@ -1,0 +1,34 @@
+Read("tight.g");
+Lg := function(arg) local s; s := Concatenation(List(arg, String)); AppendTo(OUTFILE, s, "\n"); end;
+DoCM := function(name, type, n, q, nS, need, depth)
+  local F, pts, Ms, M, P, tot, ub, t0, idx, ord, ords, S;
+  t0 := Runtime();
+  if type = "U" then F := GF(q^2); else F := GF(q); fi;
+  pts := NormedRowVectors(F^n);
+  Ms := ClassicalMaximalsGeneric(type, n, q);
+  Lg("CASE\t", name, "\t|S|=", nS, "\tClassicalMaximalsGeneric classes: ", Length(Ms), "\ttime ", Runtime()-t0, "ms");
+  tot := 0; ords := [];
+  for M in Ms do
+    P := Action(M, pts, OnLines);
+    ord := Size(P);
+    idx := nS/ord;
+    if not IsInt(idx) then Lg("  ERROR non-integer index ", ord); continue; fi;
+    ub := UB(P, depth);
+    tot := tot + ub/idx;
+    Add(ords, ord);
+    Lg("  max\torder=", ord, "\tindex=", idx, "\tJ(M)<=", Fr(ub), "=", Float(ub), "\tsigma-bound=", Float(SigmaR(ord)), "\t", IsSolvable(P), "\t", Runtime()-t0, "ms");
+  od;
+  Lg("ORDERS\t", name, "\t", SortedList(ords));
+  Lg("BOUND\t", name, "\tJ(S)-1<=", Fr(tot), "=", Float(tot), "\tneed<", need, "\t", Float(tot) < Float(need));
+end;
+cs := CASELIST;
+if "L3_16" in cs then DoCM("L3(16)", "L", 3, 16, Size(SL(3,16))/Gcd(3,15), 1/8, DEPTH); fi;
+if "L4_4"  in cs then DoCM("L4(4)",  "L", 4, 4,  Size(SL(4,4))/Gcd(4,3),  1/3, DEPTH); fi;
+if "U4_4"  in cs then DoCM("U4(4)",  "U", 4, 4,  Size(SU(4,4))/Gcd(4,5),  1/3, DEPTH); fi;
+if "U6_2"  in cs then DoCM("U6(2)",  "U", 6, 2,  Size(SU(6,2))/Gcd(6,3),  1/4, DEPTH); fi;
+if "L3_13" in cs then DoCM("L3(13)", "L", 3, 13, Size(SL(3,13))/Gcd(3,12), 1/4, DEPTH); fi;
+if "L4_5"  in cs then DoCM("L4(5)",  "L", 4, 5,  Size(SL(4,5))/Gcd(4,4),  1/4, DEPTH); fi;
+if "L4_7" in cs then DoCM("L4(7)", "L", 4, 7, Size(SL(4,7))/Gcd(4,6), 1/4, DEPTH); fi;
+if "L4_8" in cs then DoCM("L4(8)", "L", 4, 8, Size(SL(4,8))/Gcd(4,7), 1/4, DEPTH); fi;
+if "L9_2" in cs then DoCM("L9(2)", "L", 9, 2, Size(SL(9,2)), 1/2, DEPTH); fi;
+Lg("DONE");

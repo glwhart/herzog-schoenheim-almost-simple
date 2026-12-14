@@ -1,0 +1,11 @@
+Lg := function(arg) AppendTo(OUTFILE, Concatenation(List(arg, String)), "\n"); end;
+t0:=Runtime();
+Ms := ClassicalMaximalsGeneric("U", 4, 4);
+Lg("got ", Length(Ms), " ", Runtime()-t0);
+Lg(List(Ms, x->Size(x)));
+pts := NormedRowVectors(GF(16)^4);
+Lg("pts ", Length(pts), " ", Runtime()-t0);
+M := Ms[1];
+P := Action(M, pts, OnLines);
+Lg("action ", NrMovedPoints(P), " ", Runtime()-t0);
+Lg(Size(P), " ", Runtime()-t0);

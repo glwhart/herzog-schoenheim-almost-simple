@@ -1,0 +1,109 @@
+ClassicalMaximals rows: 589   native rows: 77   |Out| rows: 77   failures: 35
+  FAIL ['U', '3', '32', '0']
+  FAIL ['U', '3', '64', '0']
+  FAIL ['U', '4', '32', '0']
+  FAIL ['U', '5', '8', '0']
+  FAIL ['U', '6', '8', '0']
+  FAIL ['U', '7', '8', '0']
+  FAIL ['U', '8', '8', '0']
+  FAIL ['U', '9', '8', '0']
+  FAIL ['U', '10', '8', '0']
+  FAIL ['U', '11', '8', '0']
+  FAIL ['U', '11', '13', '0']
+  FAIL ['U', '12', '8', '0']
+  FAIL ['native', 'L', '2', '149', '0']
+  FAIL ['native', 'L', '2', '181', '0']
+  FAIL ['native', 'L', '2', '179', '0']
+  FAIL ['native', 'L', '2', '223', '0']
+  FAIL ['native', 'L', '2', '151', '0']
+  FAIL ['native', 'L', '2', '227', '0']
+  FAIL ['native', 'L', '2', '191', '0']
+  FAIL ['native', 'L', '2', '229', '0']
+  FAIL ['native', 'L', '2', '157', '0']
+  FAIL ['native', 'L', '2', '193', '0']
+  FAIL ['native', 'L', '2', '197', '0']
+  FAIL ['native', 'L', '2', '233', '0']
+  FAIL ['native', 'L', '2', '127', '0']
+  FAIL ['native', 'L', '2', '163', '0']
+  FAIL ['native', 'L', '2', '199', '0']
+  FAIL ['native', 'L', '2', '239', '0']
+  FAIL ['native', 'L', '2', '131', '0']
+  FAIL ['native', 'L', '2', '167', '0']
+  FAIL ['native', 'L', '2', '241', '0']
+  FAIL ['native', 'L', '2', '137', '0']
+  FAIL ['native', 'L', '2', '211', '0']
+  FAIL ['native', 'L', '2', '139', '0']
+  FAIL ['native', 'L', '2', '173', '0']
+unitary rows set aside (subfield-class bug): 5
+
+groups of order > 10^7 with a ClassicalMaximals bound: 501
+order formula vs ClassicalMaximals: 0 mismatches
+smallest index (KL 5.2.A) vs ClassicalMaximals: 0 mismatches
+GM Table 3: distinct maximal orders exceed C + pi(f): 0 mismatches
+T(S) >= 1 with the sigma bound: 0 mismatches
+order formula vs GAP: 0 mismatches
+smallest index vs GAP: 0 mismatches
+maximal orders: GAP vs ClassicalMaximals: 0 mismatches
+|Out| (KL 5.1.A) vs GAP: 0 mismatches
+GM Table 3 not decided by counting (distinct orders <= C + pi(f) < classes): 158
+    ('L', 2, 31, 5, 7, 5)
+    ('L', 2, 41, 5, 7, 5)
+    ('L', 2, 49, 5, 7, 6)
+    ('L', 2, 71, 5, 7, 5)
+    ('L', 2, 79, 5, 7, 5)
+    ('L', 2, 89, 5, 7, 5)
+    ('L', 2, 151, 5, 7, 5)
+    ('L', 2, 169, 5, 7, 6)
+    ('L', 2, 191, 5, 7, 5)
+    ('L', 2, 199, 5, 7, 5)
+    ('L', 2, 239, 5, 7, 5)
+    ('L', 2, 241, 5, 7, 5)
+    ('L', 2, 271, 5, 7, 5)
+    ('L', 2, 281, 5, 7, 5)
+    ('L', 2, 289, 5, 7, 6)
+    ('L', 2, 311, 5, 7, 5)
+    ('L', 2, 359, 5, 7, 5)
+    ('L', 2, 401, 5, 7, 5)
+    ('L', 2, 409, 5, 7, 5)
+    ('L', 2, 431, 5, 7, 5)
+    ('L', 2, 439, 5, 7, 5)
+    ('L', 2, 449, 5, 7, 5)
+    ('L', 2, 479, 5, 7, 5)
+    ('L', 2, 521, 5, 7, 5)
+    ('L', 2, 529, 5, 7, 6)
+    ('L', 2, 569, 5, 7, 5)
+    ('L', 2, 599, 5, 7, 5)
+    ('L', 2, 601, 5, 7, 5)
+    ('L', 2, 631, 5, 7, 5)
+    ('L', 2, 641, 5, 7, 5)
+    ('L', 2, 719, 5, 7, 5)
+    ('L', 2, 751, 5, 7, 5)
+    ('L', 2, 761, 5, 7, 5)
+    ('L', 2, 769, 5, 7, 5)
+    ('L', 2, 809, 5, 7, 5)
+    ('L', 2, 839, 5, 7, 5)
+    ('L', 2, 881, 5, 7, 5)
+    ('L', 2, 911, 5, 7, 5)
+    ('L', 2, 919, 5, 7, 5)
+    ('L', 2, 929, 5, 7, 5)
+    ('L', 2, 991, 5, 7, 5)
+    ('L', 2, 1009, 5, 7, 5)
+    ('L', 3, 19, 6, 13, 9)
+    ('L', 3, 25, 6, 11, 10)
+    ('L', 3, 31, 6, 11, 9)
+    ('L', 3, 37, 6, 13, 9)
+    ('L', 3, 43, 6, 11, 9)
+    ('L', 3, 49, 7, 14, 10)
+    ('L', 3, 61, 6, 11, 9)
+    ('L', 4, 9, 10, 18, 15)
+    ('L', 4, 13, 10, 18, 14)
+    ('L', 4, 17, 9, 16, 14)
+    ('L', 4, 25, 10, 18, 15)
+    ('L', 4, 29, 10, 18, 14)
+    ('L', 4, 37, 11, 22, 14)
+    ('L', 4, 41, 9, 16, 14)
+    ('L', 4, 49, 10, 18, 15)
+    ('L', 4, 53, 10, 18, 14)
+    ('L', 4, 61, 10, 18, 14)
+    ('L', 5, 11, 6, 16, 12)
+largest T among passing groups: [('O+', 8, 2, 0.293)]

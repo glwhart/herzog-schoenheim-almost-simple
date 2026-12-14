@@ -1,0 +1,13 @@
+U[ 3, 8 ] C5 orders [ true, [ 168, 168, 168 ] ]   |SU(n,q0)| = 216  |SL(n,q0)|\
+ = 168  centre of SU(n,q) = 3
+U[ 3, 27 ] C5 orders [ true, [ 5616, 19656 ] ]   |SU(n,q0)| = 6048  |SL(n,q0)|\
+ = 5616  centre of SU(n,q) = 1
+U[ 4, 27 ] C5 orders [ true, [ 12130560, 1549679040, 1549679040, 1545433344, 1\
+545433344, 411216631338240, 411216631338240 ] ]   |SU(n,q0)| = 13063680  |SL(n\
+,q0)| = 12130560  centre of SU(n,q) = 4
+U[ 3, 32 ] C5 orders [ true, [ 168 ] ]   |SU(n,q0)| = 216  |SL(n,q0)| = 168  c\
+entre of SU(n,q) = 3
+U[ 5, 8 ] C5 orders [ true, [ 9999360 ] ]   |SU(n,q0)| = 13685760  |SL(n,q0)| \
+= 9999360  centre of SU(n,q) = 1
+U[ 3, 125 ] C5 orders [ true, [ 372000, 372000, 372000, 5859000, 5859000, 5859\
+000 ] ]   |SU(n,q0)| = 378000  |SL(n,q0)| = 372000  centre of SU(n,q) = 3
