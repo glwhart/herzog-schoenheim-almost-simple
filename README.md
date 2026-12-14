@@ -14,6 +14,7 @@ produced it, its output, and the second, independently written program that conf
 | `compute/check2` | the second programs (simple groups, the family scan, Table 2, the Magma check) |
 | `compute/crosscheck` | comparison of the quoted data (R6), (R7), (R10) with GAP |
 | `compute/theorem41` | the values used with Theorem 4.1, in exact arithmetic |
+| `compute/formula_check` | the test-value formula of both programs, read against Theorem 3.1 |
 | `compute/env`, `compute/env.sh`, `compute/VERSIONS.md` | the pinned Julia/GAP environment |
 | `ideas/as_bounds` | Computation 3 and Lemmas 7.2–7.5 (Python) |
 | `ideas/14_checks` | Section 7.7, the groups L₂(q) (Python) |
