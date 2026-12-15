@@ -1,0 +1,10 @@
+Mon Dec 14 11:36:21 AM MST 2026
+/nobackup/autodelete/usr/$USER/cmt2/elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanchecker
+uncaught exception: Could not find any oleans for: Erdos274_hs_solvable
+== leanchecker Solution
+
+real	3m26.736s
+user	0m3.941s
+sys	0m33.102s
+LC_EXIT 0
+Mon Dec 14 11:41:35 AM MST 2026

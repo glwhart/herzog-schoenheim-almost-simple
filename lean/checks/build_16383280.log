@@ -1,0 +1,66 @@
+Mon Dec 14 02:22:45 PM MST 2026
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+ec129d52393da3982c615618cb4f13c724cdb51f  HsLean/TailT1.lean
+ed8d1cd60ec177664e60f450733346eab651dc7c  HsLean/TailT2.lean
+9a00d82d8f9a3d622c3b00343dc2ed350a9ee484  HsLean/TheoremA.lean
+== build
+
+real	8m37.502s
+user	2m12.566s
+sys	0m34.258s
+BUILD_EXIT 0
+info: HsLean/TailT2.lean:442:0: 'HerzogSchoenheim.Tail.tail_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:443:0: 'HerzogSchoenheim.Tail.tail_nonunitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:444:0: 'HerzogSchoenheim.Tail.tail_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18296/18297] Ran HsLean.TailT2:irArts
+warning: HsLean/TailT2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+== sorry, warnings, errors:
+2:warning: HsLean/TheoremA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+3:warning: HsLean/TheoremA.lean:23:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+8:warning: HsLean/TheoremA.lean:84:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+12:warning: HsLean/TheoremA.lean:177:56: Numeric projections are disallowed.
+21:warning: HsLean/TheoremA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+23:warning: HsLean/TailT1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+24:warning: HsLean/TailT1.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+27:warning: HsLean/TailT1.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+30:warning: HsLean/TailT1.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+33:warning: HsLean/TailT1.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+38:warning: HsLean/TailT1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+40:warning: HsLean/TailT2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+41:warning: HsLean/TailT2.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+44:warning: HsLean/TailT2.lean:148:100: This line exceeds the 100 character limit, please shorten it!
+47:warning: HsLean/TailT2.lean:163:100: This line exceeds the 100 character limit, please shorten it!
+50:warning: HsLean/TailT2.lean:225:100: This line exceeds the 100 character limit, please shorten it!
+53:warning: HsLean/TailT2.lean:240:100: This line exceeds the 100 character limit, please shorten it!
+60:warning: HsLean/TailT2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+== axioms (from the #print axioms lines in each file)
+info: HsLean/TheoremA.lean:242:0: 'HerzogSchoenheim.theoremA' depends on axioms: [propext, choice, Quot.sound]
+⚠ [18292/18297] Ran HsLean.TheoremA:irArts
+--
+info: HsLean/TailT1.lean:200:0: 'HerzogSchoenheim.Tail1.tail1' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18294/18297] Ran HsLean.TailT1:irArts
+--
+info: HsLean/TailT2.lean:442:0: 'HerzogSchoenheim.Tail.tail_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:443:0: 'HerzogSchoenheim.Tail.tail_nonunitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:444:0: 'HerzogSchoenheim.Tail.tail_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18296/18297] Ran HsLean.TailT2:irArts
+== leanchecker --fresh HsLean.TheoremA
+
+real	46m32.967s
+user	38m24.353s
+sys	0m54.776s
+LC_EXIT_HsLean.TheoremA 0
+== leanchecker --fresh HsLean.TailT1
+
+real	44m54.216s
+user	38m14.708s
+sys	0m57.574s
+LC_EXIT_HsLean.TailT1 0
+== leanchecker --fresh HsLean.TailT2
+
+real	44m54.794s
+user	38m16.613s
+sys	0m56.849s
+LC_EXIT_HsLean.TailT2 0
+Mon Dec 14 04:47:45 PM MST 2026

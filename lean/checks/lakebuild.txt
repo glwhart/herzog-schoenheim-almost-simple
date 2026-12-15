@@ -1,0 +1,61 @@
+⚠ [18291/18297] Built HsLean.TheoremA (274s)
+warning: HsLean/TheoremA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HsLean/TheoremA.lean:23:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: HsLean/TheoremA.lean:84:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: HsLean/TheoremA.lean:177:56: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+info: HsLean/TheoremA.lean:242:0: 'HerzogSchoenheim.theoremA' depends on axioms: [propext, choice, Quot.sound]
+⚠ [18292/18297] Ran HsLean.TheoremA:irArts
+warning: HsLean/TheoremA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Built HsLean.TailT1 (283s)
+warning: HsLean/TailT1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HsLean/TailT1.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT1.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT1.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT1.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: HsLean/TailT1.lean:200:0: 'HerzogSchoenheim.Tail1.tail1' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18294/18297] Ran HsLean.TailT1:irArts
+warning: HsLean/TailT1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Built HsLean.TailT2 (395s)
+warning: HsLean/TailT2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HsLean/TailT2.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT2.lean:148:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT2.lean:163:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT2.lean:225:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: HsLean/TailT2.lean:240:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: HsLean/TailT2.lean:442:0: 'HerzogSchoenheim.Tail.tail_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:443:0: 'HerzogSchoenheim.Tail.tail_nonunitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HsLean/TailT2.lean:444:0: 'HerzogSchoenheim.Tail.tail_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18296/18297] Ran HsLean.TailT2:irArts
+warning: HsLean/TailT2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).

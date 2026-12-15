@@ -1,0 +1,23 @@
+commit d701decf37c225a3e5326fade4bd92121b1f93d4
+Mon Dec 14 10:57:18 AM MST 2026
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+== build
+
+real	8m23.554s
+user	3m48.777s
+sys	3m18.413s
+build exit 0
+✔ [2273/2277] Built Erdos274.KnownCases.Solvable.SevenCB (40s)
+✔ [2274/2277] Built Erdos274.KnownCases.Solvable.Step4 (39s)
+✔ [2275/2277] Built Erdos274.KnownCases.Solvable (37s)
+✔ [2276/2277] Built Solution (40s)
+Build completed successfully (2277 jobs).
+== warnings or sorry outside Challenge.lean:
+== our restatement
+'our_HS_finite_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos274.Palomar.herzog_schonheim_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos274.Palomar.erdos_274_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+OURCHECK_OK
+== leanchecker
+leanchecker exit 0
+Mon Dec 14 11:10:22 AM MST 2026

@@ -18,4 +18,5 @@ produced it, its output, and the second, independently written program that conf
 | `compute/env`, `compute/env.sh`, `compute/VERSIONS.md` | the pinned Julia/GAP environment |
 | `ideas/as_bounds` | Computation 3 and Lemmas 7.2–7.5 (Python) |
 | `ideas/14_checks` | Section 7.7, the groups L₂(q) (Python) |
-| `lean` | Lean 4 proofs of Theorem 3.1 and of the inequalities in Lemmas 7.3 and 7.4 |
+| `lean` | Lean 4 proofs of Theorem 3.1 and of the inequalities in Lemmas 7.3 and 7.4. `lean/README.md` compares their statements with the paper, and `lean/checks` holds the build and kernel check |
+| `lean/menon_check` | our build and kernel check of Menon's Lean proof for solvable groups, which the paper uses for one family |
