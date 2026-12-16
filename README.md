@@ -1,7 +1,8 @@
 # The Herzog–Schönheim conjecture for almost simple groups: code and data
 
 Code, data and Lean proofs for the paper *The Herzog–Schönheim conjecture for almost simple groups* by
-C. Braxton Owens and Gus L. W. Hart (Brigham Young University).
+C. Braxton Owens and Gus L. W. Hart (Brigham Young University),
+[arXiv:2612.23369](https://arxiv.org/abs/2612.23369).
 
 **Start with [`COMPUTATIONS.md`](COMPUTATIONS.md).** It maps each computer-assisted statement of the paper
 (Computations 1–4, Lemmas 7.2–7.5, Section 7.7, the values used with Theorem 4.1) to the program that
